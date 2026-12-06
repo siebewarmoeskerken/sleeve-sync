@@ -18,7 +18,7 @@ Sleeve Sync listens exclusively to supported music apps and ignores regular brow
 
 * 🖼️ **Ultra-High-Resolution Artwork:** Fetches master album covers up to `3000×3000` pixels (with automatic fallback to `1400×1400`).
 * 🔄 **Desktop & Lockscreen Sync:** Updates both your desktop background and Windows 11 lockscreen simultaneously.
-* 🪶 **Zero Bloat:** Overwrites a single temporary file in `%TEMP%` (`sleevesync_current_cover.jpg`) so it never fills up your storage, and runs silently in the background with near-zero resource usage (~20 MB RAM and 0% CPU while idle).
+* 🪶 **Zero Bloat:** Overwrites a single temporary file in `%TEMP%` (`sleevesync_current_cover.jpg`) so it never fills up your storage, and runs silently in the background with near-zero resource usage (~2 MB RAM and 0% CPU while idle).
 
 ## 📋 Prerequisites
 
